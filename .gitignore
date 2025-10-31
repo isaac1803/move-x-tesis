@@ -1,0 +1,23 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+**/.terraform/*
+**/.terraform.lock.hcl
+.terraform/
+.terraform.lock.hcl
+
+# Terraform variable files (pueden contener información sensible)
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Crash log files
+crash.log
+crash.*.log
+
+# General
+.DS_Store

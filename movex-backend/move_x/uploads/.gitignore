@@ -1,0 +1,11 @@
+# Ignorar todos los archivos subidos por usuarios
+logos/*
+conductores/*
+
+# Excepto archivos .gitkeep
+!logos/.gitkeep
+!conductores/.gitkeep
+
+# Mantener la carpeta default con sus archivos
+!default/
+!default/**
